@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Data & Model Artifacts
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
