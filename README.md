@@ -26,10 +26,10 @@ A real-time machine learning fraud detection and transaction monitoring system b
 ## UI Previews
 
 ### Real-Time Fraud Monitoring Dashboard
-![FraudPulse Live Dashboard](screenshots/live_dashboard.png)
+![FraudPulse Live Dashboard](docs/images/live_dashboard.png)
 
 ### ML Model Comparison & Feature Importance
-![FraudPulse ML Analytics](screenshots/ml_analytics.png)
+![FraudPulse ML Analytics](docs/images/ml_analytics.png)
 
 ---
 
@@ -51,8 +51,10 @@ FraudPulse/
 │
 ├── notebooks/                # Exploratory data analysis & model experimentation
 ├── tests/                    # Unit & pipeline integration tests
-├── screenshots/              # UI previews
+├── docs/images/              # UI preview screenshots
 ├── .gitignore
+├── LICENSE
+├── requirements.txt
 └── README.md
 ```
 
